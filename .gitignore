@@ -1,0 +1,49 @@
+# --- Project data (local only) ---
+data/
+*.sqlite
+*.db
+*.parquet
+cache/
+.cache/
+
+# Raw media, wherever it ends up
+*.mp4
+*.webm
+*.ts
+*.mov
+
+# Models / weights
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Site build output (deployed by Actions, not committed) ---
+web/_build/

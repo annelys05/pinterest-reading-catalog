@@ -1,0 +1,16 @@
+board_url: https://www.pinterest.com/ammy2000com/lectura/
+
+paths:
+  raw: data/raw
+  db: data/catalog.sqlite
+  cache: data/cache
+  catalog: catalog
+
+extract:
+  pipeline_version: v0
+  model: qwen3-vl:4b        # qwen3-vl:8b on the GPU laptop
+  video_keyframes: 6
+
+enrich:
+  sources: [openlibrary, googlebooks, hardcover, wikidata]
+  auto_accept_score: 0.90

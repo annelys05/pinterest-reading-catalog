@@ -1,0 +1,13 @@
+# Manual corrections that always win over the pipeline.
+#
+# ignore:        pins that are not books (misplaced on the board)
+#   - pin_id: "123456789"
+#     reason: "recipe, misplaced"
+#
+# force_match:   pin/book pairs resolved by hand
+#   - pin_id: "123456789"
+#     book_index: 0
+#     isbn: "9780000000000"
+
+ignore: []
+force_match: []

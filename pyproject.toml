@@ -1,0 +1,22 @@
+[project]
+name = "pinterest-reading-catalog"
+version = "0.0.1"
+description = "Pinterest reading board -> enriched book catalog with local VLMs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "pyyaml",
+    "python-dotenv",
+    "requests",
+]
+# Stage-specific dependencies are added phase by phase.
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "pre-commit"]
+
+[tool.setuptools]
+packages = ["ingest", "extract", "enrich", "review", "web", "eval"]
+
+[tool.ruff]
+line-length = 100
